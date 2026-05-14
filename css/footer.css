@@ -1,0 +1,116 @@
+/* ============================================
+   FOOTER - Exact conversion from Tailwind
+   ============================================ */
+
+.footer{
+  width:100%;
+  background:#fff;
+  font-family:'Open Sans',sans-serif;
+}
+
+.footer__banner{
+  max-width:var(--container-max);
+  margin:0 auto;
+  padding:40px 24px;
+}
+
+@media (min-width:1024px){
+  .footer__banner{padding:40px 32px}
+}
+
+.footer__banner-box{
+  width:100%;
+  border:1px solid var(--color-gray-200);
+  border-radius:20px;
+  padding:32px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  align-items:center;
+  gap:24px;
+}
+
+@media (min-width:768px){
+  .footer__banner-box{flex-direction:row}
+}
+
+.footer__logo img{height:56px;object-fit:contain}
+
+.footer__banner-text{text-align:left}
+
+.footer__banner-title{
+  color:var(--color-black);
+  font-size:18px;
+  line-height:1.375;
+  font-weight:700;
+}
+
+.footer__banner-title span{color:var(--color-primary)}
+
+.footer__links{
+  max-width:var(--container-max);
+  margin:0 auto;
+  padding:40px 24px;
+  display:grid;
+  grid-template-columns:1fr;
+  gap:40px;
+}
+
+@media (min-width:640px){
+  .footer__links{grid-template-columns:repeat(2,1fr)}
+}
+
+@media (min-width:1024px){
+  .footer__links{padding:40px 32px;grid-template-columns:repeat(4,1fr)}
+}
+
+.footer__col-title{
+  font-weight:600;
+  color:var(--color-black);
+  margin-bottom:12px;
+  font-size:16px;
+}
+
+.footer__col-list{display:flex;flex-direction:column;gap:8px}
+
+.footer__col-list li{color:var(--color-gray-600);font-size:14px}
+
+.footer__bottom{
+  border-top:1px solid var(--color-gray-200);
+}
+
+.footer__bottom-inner{
+  max-width:var(--container-max);
+  margin:0 auto;
+  padding:24px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  align-items:center;
+  gap:16px;
+}
+
+@media (min-width:768px){
+  .footer__bottom-inner{flex-direction:row}
+}
+
+.footer__copyright{
+  color:var(--color-gray-600);
+  font-size:14px;
+  text-align:center;
+}
+
+@media (min-width:768px){
+  .footer__copyright{text-align:left}
+}
+
+.footer__legal{
+  display:flex;
+  gap:24px;
+  font-size:14px;
+  color:var(--color-gray-600);
+}
+
+.footer__legal span{cursor:pointer;transition:color 300ms ease}
+
+.footer__legal span:hover{color:var(--color-black)}

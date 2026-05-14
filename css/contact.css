@@ -1,0 +1,171 @@
+/* ============================================
+   CONTACT US - Exact conversion from Tailwind
+   ============================================ */
+
+.contact{
+  width:100%;
+  padding-top:100px;
+  padding-bottom:100px;
+  background:rgba(255,255,255,0.5);
+  font-family:'Open Sans',sans-serif;
+  border-bottom:1px solid var(--color-gray-300);
+}
+
+.contact__inner{
+  max-width:var(--container-max);
+  margin:0 auto;
+  padding:0 24px;
+}
+
+@media (min-width:1024px){
+  .contact__inner{padding:0 32px}
+}
+
+.contact__box{
+  width:100%;
+  border-radius:32px;
+  background:var(--color-primary);
+  padding:56px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:64px;
+}
+
+@media (min-width:1024px){
+  .contact__box{flex-direction:row}
+}
+
+.contact__left{
+  width:100%;
+  color:#fff;
+}
+
+@media (min-width:1024px){
+  .contact__left{width:644px}
+}
+
+.contact__title{
+  font-size:44px;
+  font-weight:600;
+  line-height:1.25;
+  color:#fff;
+}
+
+@media (min-width:768px){
+  .contact__title{font-size:52px}
+}
+
+.contact__desc{
+  color:var(--color-gray-300);
+  margin-top:24px;
+  font-size:16px;
+  line-height:1.625;
+}
+
+.contact__divider{
+  width:100%;
+  height:1px;
+  background:rgba(255,255,255,0.3);
+  margin-top:24px;
+  margin-bottom:24px;
+}
+
+.contact__info{
+  color:var(--color-gray-300);
+  font-size:14px;
+  line-height:1.625;
+}
+
+.contact__info span{color:#fff;font-weight:500}
+
+.contact__right{width:100%}
+
+@media (min-width:1024px){
+  .contact__right{width:356px}
+}
+
+.contact__form{
+  background:#fff;
+  border-radius:16px;
+  padding:20px;
+  box-shadow:0 10px 15px -3px rgba(0,0,0,0.1),0 4px 6px -2px rgba(0,0,0,0.05);
+}
+
+.contact__form-title{
+  color:var(--color-black);
+  font-size:18px;
+  font-weight:600;
+  margin-bottom:16px;
+}
+
+.contact__form-group{display:flex;flex-direction:column;gap:12px}
+
+.contact__input{
+  width:100%;
+  height:42px;
+  padding:0 12px;
+  border:1px solid var(--color-gray-300);
+  border-radius:6px;
+  font-size:14px;
+  outline:none;
+  font-family:inherit;
+}
+
+.contact__phone-wrap{display:flex;gap:8px}
+
+.contact__country{position:relative;width:110px}
+
+.contact__country-btn{
+  width:100%;
+  height:42px;
+  border:1px solid var(--color-gray-300);
+  border-radius:6px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:0 8px;
+  font-size:14px;
+  background:#fff;
+  cursor:pointer;
+}
+
+.contact__country-menu{
+  position:absolute;
+  z-index:50;
+  margin-top:4px;
+  width:100%;
+  background:#fff;
+  border:1px solid var(--color-gray-200);
+  border-radius:6px;
+  box-shadow:0 10px 15px -3px rgba(0,0,0,0.1),0 4px 6px -2px rgba(0,0,0,0.05);
+  overflow:hidden;
+}
+
+.contact__country-item{
+  padding:8px 12px;
+  font-size:14px;
+  display:flex;
+  align-items:center;
+  gap:8px;
+  cursor:pointer;
+  transition:background-color 150ms ease;
+}
+
+.contact__country-item:hover{background:var(--color-gray-100)}
+
+.contact__country-label{color:var(--color-gray-500);font-size:12px}
+
+.contact__btn{
+  width:100%;
+  height:44px;
+  margin-top:8px;
+  background:var(--color-black);
+  color:#fff;
+  border-radius:6px;
+  font-size:14px;
+  font-weight:500;
+  transition:background-color 300ms ease;
+}
+
+.contact__btn:hover{background:var(--color-gray-800)}

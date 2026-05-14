@@ -1,0 +1,128 @@
+/* ============================================
+   REVIEWS - Exact conversion from Tailwind
+   ============================================ */
+
+.reviews{
+  width:100%;
+  background:rgba(255,255,255,0.5);
+  padding-top:96px;
+  padding-bottom:96px;
+  font-family:'Open Sans',sans-serif;
+  border-bottom:1px solid var(--color-gray-200);
+}
+
+.reviews__header{
+  max-width:900px;
+  margin:0 auto;
+  padding:0 24px;
+  text-align:center;
+}
+
+.reviews__title{
+  font-size:44px;
+  font-weight:600;
+  color:var(--color-black);
+}
+
+@media (min-width:768px){
+  .reviews__title{font-size:56px}
+}
+
+.reviews__desc{
+  color:var(--color-gray-500);
+  font-size:18px;
+  margin-top:20px;
+}
+
+@media (min-width:768px){
+  .reviews__desc{font-size:20px}
+}
+
+.reviews__carousel{
+  margin-top:64px;
+  display:flex;
+  gap:24px;
+  overflow-x:scroll;
+  scroll-behavior:auto;
+  scrollbar-width:none;
+  padding:0 24px;
+  will-change:scroll-position;
+}
+
+.reviews__carousel::-webkit-scrollbar{
+  display:none;
+}
+
+@media (min-width:1024px){
+  .reviews__carousel{
+    padding:0 40px;
+  }
+}
+
+.reviews__card{
+  width:420px;
+  height:402px;
+  flex-shrink:0;
+  border-radius:24px;
+  border:2px solid var(--color-gray-200);
+  padding:32px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  background:#fff;
+  box-shadow:0 20px 25px -5px rgba(0,0,0,0.1),0 10px 10px -5px rgba(0,0,0,0.04);
+  transition:all 500ms ease;
+}
+
+.reviews__quote{
+  font-size:80px;
+  line-height:1;
+  font-weight:600;
+  color:var(--color-accent);
+  height:50px;
+}
+
+.reviews__card-title{
+  margin-top:24px;
+  font-size:28px;
+  line-height:36px;
+  font-weight:600;
+  color:var(--color-black);
+}
+
+.reviews__card-desc{
+  margin-top:20px;
+  font-size:15px;
+  line-height:28px;
+  color:var(--color-gray-500);
+}
+
+.reviews__profile{
+  display:flex;
+  align-items:center;
+  gap:16px;
+}
+
+.reviews__avatar{
+  width:56px;
+  height:56px;
+  border-radius:9999px;
+  border:1px solid var(--color-gray-300);
+  background:var(--color-gray-100);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.reviews__avatar svg{width:24px;height:24px;color:var(--color-gray-500)}
+
+.reviews__name{
+  color:var(--color-black);
+  font-weight:600;
+  font-size:16px;
+}
+
+.reviews__role{
+  color:var(--color-gray-500);
+  font-size:14px;
+}
